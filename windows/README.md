@@ -1,4 +1,4 @@
-# 字幕宝 · Windows 版
+# 实时字幕宝 · Windows 版
 
 [![Windows](https://github.com/yangli-0409/Awesome-Realtime-Translator/actions/workflows/windows.yml/badge.svg)](https://github.com/yangli-0409/Awesome-Realtime-Translator/actions/workflows/windows.yml)
 
